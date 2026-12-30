@@ -1,3 +1,10 @@
+# roo_logging 1.6.2
+
+- Updated Bazel and PlatformIO dependencies to `roo_time` 2.2.2 and `roo_threads` 1.4.1. These are minimum versions in PlatformIO.
+- Upgraded `roo_testing` to 3.0.0. ESP32, ESP32-C3, and ESP32-S3 emulation profiles now use the ESP-IDF version supplied by the selected platform.
+
+---
+
 # roo_logging 1.6.1
 
 - Fixed Arduino dependency discovery by including `roo_time.h` directly so the build can locate `roo_time` when logging code uses `roo_time/format.h`.
