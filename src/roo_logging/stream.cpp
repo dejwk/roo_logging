@@ -32,6 +32,7 @@
 #include "roo_logging/stream.h"
 
 #include <cstdint>
+#include <cstring>
 
 #include "roo_logging/internal/float_format.h"
 #include "roo_time.h"

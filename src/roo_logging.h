@@ -129,6 +129,7 @@
 #include <inttypes.h>
 
 #include <cstring>
+#include <utility>
 
 #include "roo_logging/base.h"
 #include "roo_logging/check.h"

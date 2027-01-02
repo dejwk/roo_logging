@@ -1,6 +1,8 @@
 #pragma once
 
 #if defined(ARDUINO)
+#include <cstring>
+
 #include "Arduino.h"
 
 #include "roo_backport.h"

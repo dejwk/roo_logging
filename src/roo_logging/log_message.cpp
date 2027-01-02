@@ -31,6 +31,9 @@
 
 #include "roo_logging/log_message.h"
 
+#include <cstdio>
+#include <cstring>
+
 #if (defined __FREERTOS || defined ESP_PLATFORM)
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
